@@ -16,7 +16,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5E81AC&center=true&vCenter=true&width=600&lines=Full-Stack+Backend+Engineer;PHP+Laravel+%7C+Node.js+%7C+React;Database+Architecture+%7C+API+Design;Cloud+Native+%7C+Performance+Optimization" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5E81AC&center=true&vCenter=true&width=600&lines=Full-Stack+Backend+Engineer;PHP+Laravel+%7C+Node.js+%7C+React;Database+Architecture+%7C+API+Design" alt="Typing SVG" /></a>
 </p>
 
 <div align="center">
@@ -112,7 +112,7 @@
       <td align="right"><b>Databases</b></td>
       <td>
         <img src="https://geps.dev/progress/92" alt="92%"/>
-        <sub>MySQL Optimization • PostGIS • Aggregation Pipelines • Redis Caching</sub>
+        <sub>Optimized databases. Faster queries. Scalable caching</sub>
       </td>
     </tr>
   </table>
@@ -200,7 +200,7 @@
     <table>
       <tr>
         <td>
-          <a href="https://github.com/YOUR_USERNAME/laravel-package-cache-manager">
+          <a href="https://packagist.org/packages/kholy/formbuilder">
             <b>🧩 Form Builder Laravel Package</b>
           </a><br/>
           <sub>library for creating data oriented html forms.</sub>
@@ -208,15 +208,15 @@
       </tr>
       <tr>
         <td>
-          <a href="https://github.com/YOUR_USERNAME/nodejs-job-queue">
-            <b>⚡ MultilangaugevHandler Node.js Package</b>
+          <a href="https://www.npmjs.com/package/multilanguage-handler">
+            <b>⚡ Multilangauge Handler Node.js Package</b>
           </a><br/>
           <sub>A multi-language handling library to support multi-languages in your app with the simplest most optimized way.</sub>
         </td>
       </tr>
       <tr>
         <td>
-          <a href="https://github.com/YOUR_USERNAME/react-query-crud-generator">
+          <a href="https://github.com/AhmadAlkholy/Form-Builder">
             <b>🎨 JavaScript Form Builder</b>
           </a><br/>
           <sub>Library for creating data oriented html bootstrap forms.</sub>
