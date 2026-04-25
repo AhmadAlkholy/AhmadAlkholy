@@ -3,16 +3,22 @@
 <!-- PROJECT LOGO / BANNER -->
 <br />
 <div align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D16AQHnZPXhR_WfKQ/profile-displaybackgroundimage-shrink_350_1400/B4DZWdeLeDHYAY-/0/1742103690856?e=1778716800&v=beta&t=2Q_Y9n3OLHDPWOSGBEA_B31yyfbFzZxZbz9BmVstiIM" alt="Header Banner" width="100%"/>
+  <a href="#">
+    <img src="https://media.licdn.com/dms/image/v2/D4D16AQHnZPXhR_WfKQ/profile-displaybackgroundimage-shrink_350_1400/B4DZWdeLeDHYAY-/0/1742103690856?e=1778716800&v=beta&t=2Q_Y9n3OLHDPWOSGBEA_B31yyfbFzZxZbz9BmVstiIM" alt="Header Banner" width="100%"/>
+  </a>
 </div>
 
 <!-- TITLE & INTRODUCTION -->
 
 <h1 align="center">Ahmed Alkholy</h1>
 <h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  <a href="#">
+    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  </a>
   Build. Optimize. Scale.
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  <a href="#">
+    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  </a>
 </h1>
 
 <p align="center">
@@ -35,7 +41,7 @@
 <br />
 
 <!-- ARCHITECTURE VISUALIZATION (ASCII or Image) -->
-<div align="center">
+<!-- <div align="center">
   <h3>⚙️ Current Stack Architecture</h3>
   <pre>
       ┌─────────────────┐      ┌─────────────────┐
@@ -63,7 +69,7 @@
   <p><i>Full-Stack JavaScript • Laravel Ecosystem • Polyglot Persistence</i></p>
 </div>
 
-<br />
+<br /> -->
 
 ---
 
@@ -231,10 +237,18 @@
 <div align="center">
   <h3>🔍 Currently Deep Diving Into</h3>
   <p>
-    <img src="https://img.shields.io/badge/Laravel_Octane-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-    <img src="https://img.shields.io/badge/Serverless_Functions-FF9900?style=flat-square&logo=awslambda&logoColor=white" />
-    <img src="https://img.shields.io/badge/React_Server_Components-61DAFB?style=flat-square&logo=react&logoColor=black" />
-    <img src="https://img.shields.io/badge/MySQL_8.0_Optimizer-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+    <a href="https://laravel.com/docs/octane">
+      <img src="https://img.shields.io/badge/Laravel_Octane-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+    </a>
+    <a href="https://www.serverless.com/framework/docs">
+      <img src="https://img.shields.io/badge/Serverless_Functions-FF9900?style=flat-square&logo=awslambda&logoColor=white" />
+    </a>
+    <a href="https://react.dev/reference/rsc/server-components">
+      <img src="https://img.shields.io/badge/React_Server_Components-61DAFB?style=flat-square&logo=react&logoColor=black" />
+    </a>
+    <a href="https://dev.mysql.com/doc/refman/8.4/en/controlling-optimizer.html">
+      <img src="https://img.shields.io/badge/MySQL_Optimizer-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+    </a>
   </p>
 </div>
 
