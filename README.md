@@ -1,12 +1,12 @@
 <a name="readme-top"></a>
 
 <!-- PROJECT LOGO / BANNER -->
-<br />
+<!-- <br />
 <div align="center">
   <a href="#">
     <img src="https://media.licdn.com/dms/image/v2/D4D16AQHnZPXhR_WfKQ/profile-displaybackgroundimage-shrink_350_1400/B4DZWdeLeDHYAY-/0/1742103690856?e=1778716800&v=beta&t=2Q_Y9n3OLHDPWOSGBEA_B31yyfbFzZxZbz9BmVstiIM" alt="Header Banner" width="100%"/>
   </a>
-</div>
+</div> -->
 
 <!-- TITLE & INTRODUCTION -->
 
