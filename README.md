@@ -10,15 +10,17 @@
 
 <!-- TITLE & INTRODUCTION -->
 
-<h1 align="center">Ahmed Alkholy</h1>
 <h1 align="center">
   <a href="#">
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
   </a>
-  Build. Optimize. Scale.
+  Hi I'm Ahmed Alkholy
   <a href="#">
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
   </a>
+</h1>
+<h1 align="center">
+  Build. Optimize. Scale.
 </h1>
 
 <p align="center">
@@ -73,7 +75,9 @@
 
 ---
 
-### 🧠 Core Competencies & Specializations
+<div align="center">
+  <h3>Core Competencies & Specializations</h3>
+</div>
 
 <div align="center">
   
@@ -90,7 +94,7 @@
 <br />
 
 <div align="center">
-  <h4>🔧 Proficiency Breakdown</h4>
+  <h4>Proficiency Breakdown</h4>
   
   <table>
     <tr>
@@ -126,7 +130,9 @@
 
 ---
 
-### 📈 Engineering Metrics & Philosophy
+<div align="center">
+  <h3>Engineering Metrics & Philosophy</h3>
+</div>
 
 > *"Clean code is good. Clean architecture with proper indexing and caching is better."*
 
@@ -143,7 +149,9 @@
 
 ---
 
-### 🚀 Featured Projects
+<div align="center">
+  <h3>Featured Projects</h3>
+</div>
 
 <div align="center">
   <table>
@@ -201,13 +209,13 @@
 
 <div align="center">
   <details>
-    <summary><b>📂 Click to expand: Additional Projects & Contributions</b></summary>
+    <summary><b>Click to expand: Additional Projects & Contributions</b></summary>
     <br />
     <table>
       <tr>
         <td>
           <a href="https://packagist.org/packages/kholy/formbuilder">
-            <b>🧩 Form Builder Laravel Package</b>
+            <b>Form Builder Laravel Package</b>
           </a><br/>
           <sub>library for creating data oriented html forms.</sub>
         </td>
@@ -215,7 +223,7 @@
       <tr>
         <td>
           <a href="https://www.npmjs.com/package/multilanguage-handler">
-            <b>⚡ Multilangauge Handler Node.js Package</b>
+            <b>Multilangauge Handler Node.js Package</b>
           </a><br/>
           <sub>A multi-language handling library to support multi-languages in your app with the simplest most optimized way.</sub>
         </td>
@@ -223,7 +231,7 @@
       <tr>
         <td>
           <a href="https://github.com/AhmadAlkholy/Form-Builder">
-            <b>🎨 JavaScript Form Builder</b>
+            <b>JavaScript Form Builder</b>
           </a><br/>
           <sub>Library for creating data oriented html bootstrap forms.</sub>
         </td>
@@ -235,7 +243,7 @@
 ---
 
 <div align="center">
-  <h3>🔍 Currently Deep Diving Into</h3>
+  <h3>Currently Deep Diving Into</h3>
   <p>
     <a href="https://laravel.com/docs/octane">
       <img src="https://img.shields.io/badge/Laravel_Octane-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
