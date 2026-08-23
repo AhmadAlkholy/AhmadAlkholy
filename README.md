@@ -153,56 +153,233 @@
   <h3>Featured Projects</h3>
 </div>
 
+<!-- ========================================================= -->
+<!-- 01 — E-COMMERCE -->
+<!-- ========================================================= -->
+
+<table>
+<tr>
+<td width="55%" valign="middle">
+
+<a href="https://kholy.dev/ecommerce">
+<img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/a1f1abab-4130-406f-a1b1-d409c0755e3e.png" width="100%" />
+</a>
+
+</td>
+
+<td width="45%" valign="middle">
+
 <div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <a href="https://kholy.dev/ecommerce">
-          <img src="https://kholy.dev/assets/imgs/ec.webp" width="100%"/>
-        </a>
-        <br />
-        <sub>
-          <b>🛒 E-Commerce Demo</b><br/>
-          <i>Laravel 11 • MySQL • Redis • Next.js • React • Docker</i><br/>
-          • Responsive e-commerce platform using a Laravel RESTful API backend and a Next.js frontend
-        </sub>
-      </td>
-      <td width="50%">
-        <a href="https://kholy.dev/chess/">
-          <img src="https://ahmadalkholy.github.io/Javascript-Chess-Game/img/share.jpeg" width="100%"/>
-        </a>
-        <br />
-        <sub>
-          <b>♘ JavaScript Chess Game</b><br/>
-          <i>Developed an interactive chess game with dynamic gameplay adhering to standard chess rules with an ai player
-        </sub>
-      </td>
-    </tr>
-    <!-- <tr>
-      <td width="50%">
-        <a href="https://github.com/YOUR_USERNAME/laravel-microservices-k8s">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=laravel-microservices-k8s&theme=nord&hide_border=true&bg_color=2E3440&title_color=88C0D0&icon_color=81A1C1&text_color=ECEFF4" width="100%"/>
-        </a>
-        <br />
-        <sub>
-          <b>☸️ Laravel Microservices on Kubernetes</b><br/>
-          <i>Laravel • Docker • Kubernetes • RabbitMQ • MongoDB</i><br/>
-          • Service discovery • Circuit breakers • Distributed tracing • Helm charts included
-        </sub>
-      </td>
-      <td width="50%">
-        <a href="https://github.com/YOUR_USERNAME/analytics-dashboard-nextjs">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=analytics-dashboard-nextjs&theme=nord&hide_border=true&bg_color=2E3440&title_color=88C0D0&icon_color=81A1C1&text_color=ECEFF4" width="100%"/>
-        </a>
-        <br />
-        <sub>
-          <b>📊 SaaS Analytics Dashboard</b><br/>
-          <i>Next.js 14 • Laravel API • Recharts • MySQL • Redis</i><br/>
-          • App Router • Server Components • Row Level Security • Time-series optimization
-        </sub>
-      </td>
-    </tr> -->
-  </table>
+
+### 01 · E-Commerce Platform
+
+**Scalable commerce with a decoupled architecture**
+
+</div>
+
+---
+
+A full-featured e-commerce app built with a **separated backend and frontend architecture**, combining a Laravel REST API with a modern Next.js interface.
+
+**Key Features**
+
+- Decoupled RESTful API architecture
+- Redis caching for improved performance
+- Responsive shopping experience
+- Structured backend authentication and APIs
+- Containerized development with Docker
+
+<br />
+
+<div align="center">
+
+<a href="https://kholy.dev/ecommerce">
+<img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge" />
+</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<!-- ========================================================= -->
+<!-- 02 — LANGPAL -->
+<!-- ========================================================= -->
+
+<table>
+<tr>
+
+<td width="45%" valign="middle">
+
+<div align="center">
+
+### 02 · LangPal
+
+**Learn languages by talking to your own AI pal**
+
+</div>
+
+---
+
+LangPal is a **microservices-based language learning platform** where users create personalized LLM-powered chatbots and practice conversations in their target language.
+
+Users can customize each chatbot with its **name, description, language, and proficiency level**.
+
+**Key Features**
+
+- Personalized LLM-powered chatbots
+- Target-language conversation practice
+- Microservices architecture
+- Event-driven communication with RabbitMQ
+- Multiple backend technologies working together
+- Fully containerized development environment
+
+<br />
+
+<div align="center">
+
+<a href="https://kholy.dev/langpal">
+<img src="https://img.shields.io/badge/Try_LangPal-111827?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/LangPal-App">
+<img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+</td>
+
+<td width="55%" valign="middle">
+
+<a href="https://kholy.dev/langpal">
+<img src="https://baaeed-production.s3-eu-west-1.amazonaws.com/files/profiles/photos/903651/f6fb4062-c18d-42d9-8386-f4db446e9da2.png" width="100%" />
+</a>
+
+</td>
+
+</tr>
+</table>
+
+<br />
+
+<!-- ========================================================= -->
+<!-- 03 — CHESS -->
+<!-- ========================================================= -->
+
+<table>
+<tr>
+
+<td width="55%" valign="middle">
+
+<a href="https://kholy.dev/chess/">
+<img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/9c9362b1-0132-4614-9514-87f64fb1e43d.png" width="100%" />
+</a>
+
+</td>
+
+<td width="45%" valign="middle">
+
+<div align="center">
+
+### 03 · JavaScript Chess
+
+**A complete chess experience running in the browser**
+
+</div>
+
+---
+
+An interactive chess game built from scratch with **JavaScript**, implementing the core rules and mechanics required for a complete playable experience.
+
+The project includes an **AI opponent powered by the Minimax algorithm**, allowing users to play against the computer entirely in the browser.
+
+**Key Features**
+
+- Standard chess movement and rules
+- AI opponent using Minimax
+- Position evaluation and move selection
+- Interactive board and game state
+- Built without a chess framework
+
+<br />
+
+<div align="center">
+
+<a href="https://kholy.dev/chess/">
+<img src="https://img.shields.io/badge/Play_Chess-111827?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/AhmadAlkholy/Javascript-Chess-Game">
+<img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<!-- ========================================================= -->
+<!-- 04 — POEM CHECKER -->
+<!-- ========================================================= -->
+
+<table>
+<tr>
+
+<td width="45%" valign="middle">
+
+<div align="center">
+
+### 04 · ميزان الشعر
+
+**تحليل أوزان الشعر العربي بطريقة تفاعلية**
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+أداة تفاعلية تساعد على **تحليل الأبيات الشعرية والتعرف على أوزانها وبحورها**.
+
+تم تصميم المشروع ليكون مساعدًا للمهتمين بتعلم **علم العَروض والشعر العربي**، حيث يمكن للمستخدم إدخال الشطر الشعري والحصول على تحليل يساعده على فهم الوزن.
+
+</div>
+
+**الميزات الرئيسية**
+
+- تحليل النص الشعري
+- التعرف على أوزان الشعر
+- مساعد لتعلم علم العَروض
+- تجربة استخدام بسيطة ومباشرة
+- - معالجة النص وفق أنماط الأوزان الشعرية
+
+<br />
+
+<div align="center">
+
+<a href="https://kholy.dev/poemchecker">
+<img src="https://img.shields.io/badge/View_Project-111827?style=for-the-badge" />
+</a>
+
+</div>
+
+</td>
+
+<td width="55%" valign="middle">
+
+<img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/6edd7f9c-c6c5-46e2-860e-07b8cb824ea0.png" width="100%" />
+
+</td>
+
+</tr>
+</table>
 </div>
 
 <br />
