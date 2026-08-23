@@ -374,7 +374,9 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
 
 <td width="55%" valign="middle">
 
+<a href="https://kholy.dev/poemchecker">
 <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/6edd7f9c-c6c5-46e2-860e-07b8cb824ea0.png" width="100%" />
+</a>
 
 </td>
 
