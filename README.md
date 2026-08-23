@@ -194,7 +194,7 @@ A full-featured e-commerce app built with a **separated backend and frontend arc
 <div align="center">
 
 <a href="https://kholy.dev/ecommerce">
-<img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logoColor=white" />
 </a>
 
 </div>
@@ -242,7 +242,7 @@ Users can customize each chatbot with its **name, description, language, and pro
 <div align="center">
 
 <a href="https://kholy.dev/langpal">
-<img src="https://img.shields.io/badge/Try_LangPal-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Try_LangPal-2563EB?style=for-the-badge&logo=link&logoColor=white" />
 </a>
 
 <a href="https://github.com/LangPal-App">
@@ -310,7 +310,7 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
 <div align="center">
 
 <a href="https://kholy.dev/chess/">
-<img src="https://img.shields.io/badge/Play_Chess-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Play_Chess-2563EB?style=for-the-badge&logo=link&logoColor=white" />
 </a>
 
 <a href="https://github.com/AhmadAlkholy/Javascript-Chess-Game">
@@ -365,7 +365,7 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
 <div align="center">
 
 <a href="https://kholy.dev/poemchecker">
-<img src="https://img.shields.io/badge/View_Project-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logoColor=white" />
 </a>
 
 </div>
