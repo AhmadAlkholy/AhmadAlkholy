@@ -161,7 +161,7 @@
 <tr>
 <td width="55%" valign="middle">
 
-<a href="https://kholy.dev/ecommerce">
+<a href="https://ecommerce-3gni.onrender.com">
 <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/a1f1abab-4130-406f-a1b1-d409c0755e3e.png" width="100%" />
 </a>
 
@@ -193,7 +193,7 @@ A full-featured e-commerce app built with a **separated backend and frontend arc
 
 <div align="center">
 
-<a href="https://kholy.dev/ecommerce">
+<a href="https://ecommerce-3gni.onrender.com">
 <img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logoColor=white" />
 </a>
 
@@ -241,7 +241,7 @@ Users can customize each chatbot with its **name, description, language, and pro
 
 <div align="center">
 
-<a href="https://kholy.dev/langpal">
+<a href="https://langpals.onrender.com">
 <img src="https://img.shields.io/badge/Try_LangPal-2563EB?style=for-the-badge&logo=link&logoColor=white" />
 </a>
 
@@ -255,7 +255,7 @@ Users can customize each chatbot with its **name, description, language, and pro
 
 <td width="55%" valign="middle">
 
-<a href="https://kholy.dev/langpal">
+<a href="https://langpals.onrender.com">
 <img src="https://baaeed-production.s3-eu-west-1.amazonaws.com/files/profiles/photos/903651/f6fb4062-c18d-42d9-8386-f4db446e9da2.png" width="100%" />
 </a>
 
@@ -275,7 +275,7 @@ Users can customize each chatbot with its **name, description, language, and pro
 
 <td width="55%" valign="middle">
 
-<a href="https://kholy.dev/chess/">
+<a href="https://ahmadalkholy.github.io/Javascript-Chess-Game">
 <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/9c9362b1-0132-4614-9514-87f64fb1e43d.png" width="100%" />
 </a>
 
@@ -309,7 +309,7 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
 
 <div align="center">
 
-<a href="https://kholy.dev/chess/">
+<a href="https://ahmadalkholy.github.io/Javascript-Chess-Game">
   <img src="https://img.shields.io/badge/Play_Chess-2563EB?style=for-the-badge&logo=link&logoColor=white" />
 </a>
 
@@ -364,7 +364,7 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
 
 <div align="center">
 
-<a href="https://kholy.dev/poemchecker">
+<a href="https://poemchecker.onrender.com">
 <img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logoColor=white" />
 </a>
 
@@ -374,7 +374,7 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
 
 <td width="55%" valign="middle">
 
-<a href="https://kholy.dev/poemchecker">
+<a href="https://poemchecker.onrender.com">
 <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/6edd7f9c-c6c5-46e2-860e-07b8cb824ea0.png" width="100%" />
 </a>
 
