@@ -42,37 +42,6 @@
 
 <br />
 
-<!-- ARCHITECTURE VISUALIZATION (ASCII or Image) -->
-<!-- <div align="center">
-  <h3>⚙️ Current Stack Architecture</h3>
-  <pre>
-      ┌─────────────────┐      ┌─────────────────┐
-      │   Cloudflare    │─────▶│   API Gateway   │
-      │   (WAF/DNS)     │      │   (Laravel/Node)│
-      └─────────────────┘      └────────┬────────┘
-                                        │
-                          ┌─────────────┴─────────────┐
-                          │                           │
-               ┌──────────▼──────────┐     ┌──────────▼──────────┐
-               │   Laravel Backend   │     │    Node.js Services  │
-               │   (REST/GraphQL)    │     │   (WebSocket/Jobs)   │
-               └──────────┬──────────┘     └──────────┬──────────┘
-                          │                           │
-               ┌──────────▼──────────┐     ┌──────────▼──────────┐
-               │   React / Next.js   │     │         Redis        │
-               │   (Frontend SPA)    │◀────│   (Cache/Queue)      │
-               └─────────────────────┘     └─────────────────────┘
-                          │                           │
-               ┌──────────▼───────────────────────────▼──────────┐
-               │            Database Cluster                     │
-               │     MySQL • PostgreSQL • MongoDB                │
-               └─────────────────────────────────────────────────┘
-  </pre>
-  <p><i>Full-Stack JavaScript • Laravel Ecosystem • Polyglot Persistence</i></p>
-</div>
-
-<br /> -->
-
 ---
 
 <div align="center">
@@ -153,236 +122,127 @@
   <h3>Featured Projects</h3>
 </div>
 
-<!-- ========================================================= -->
-<!-- 01 — E-COMMERCE -->
-<!-- ========================================================= -->
+<!-- --- PROJECTS SECTION (RESPONSIVE GRID) --- -->
 
-<table>
-<tr>
-<td width="55%" valign="middle">
-
-<a href="https://ecommerce-3gni.onrender.com">
-<img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/a1f1abab-4130-406f-a1b1-d409c0755e3e.png" width="100%" />
-</a>
-
-</td>
-
-<td width="45%" valign="middle">
-
-<div align="center">
-
-### 01 · E-Commerce Platform
-
-**Scalable commerce with a decoupled architecture**
-
-</div>
-
----
-
-A full-featured e-commerce app built with a **separated backend and frontend architecture**, combining a Laravel REST API with a modern Next.js interface.
-
-**Key Features**
-
-- Decoupled RESTful API architecture
-- Redis caching for improved performance
-- Responsive shopping experience
-- Structured backend authentication and APIs
-- Containerized development with Docker
-
-<br />
-
-<div align="center">
-
-<a href="https://ecommerce-3gni.onrender.com">
-<img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logoColor=white" />
-</a>
-
-</div>
-
-</td>
-</tr>
+<table width="100%" align="center">
+  <tr>
+    <!-- Project 1 -->
+    <td width="50%" valign="top">
+      <a href="https://ecommerce-3gni.onrender.com">
+        <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/a1f1abab-4130-406f-a1b1-d409c0755e3e.png" alt="E-commerce platform screenshot" width="100%" />
+      </a>
+      <div align="center">
+        <h3>01 · E-Commerce Platform</h3>
+        <b>Scalable commerce with a decoupled architecture</b>
+      </div>
+      <details>
+        <summary>About this app</summary>
+        <p>A full-featured e-commerce app built with a <b>separated backend and frontend architecture</b>, combining a Laravel REST API with a modern Next.js interface.</p>
+        <ul align="left">
+          <li>Decoupled RESTful API architecture</li>
+          <li>Redis caching for improved performance</li>
+          <li>Responsive shopping experience</li>
+          <li>Structured backend authentication and APIs</li>
+          <li>Containerized development with Docker</li>
+        </ul>
+      </details>
+      <div align="center">
+        <a href="https://ecommerce-3gni.onrender.com">
+          <img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logoColor=white" />
+        </a>
+      </div>
+    </td>
+    <!-- Project 2 -->
+    <td width="50%" valign="top">
+      <a href="https://langpals.onrender.com">
+        <img src="https://baaeed-production.s3-eu-west-1.amazonaws.com/files/profiles/photos/903651/f6fb4062-c18d-42d9-8386-f4db446e9da2.png" alt="LangPal screenshot" width="100%" />
+      </a>
+      <div align="center">
+        <h3>02 · LangPal</h3>
+        <b>Learn languages by talking to your own AI pal</b>
+      </div>
+      <details>
+        <summary>About this app</summary>
+        <p>LangPal is a <b>microservices-based language learning platform</b> where users create personalized LLM-powered chatbots and practice conversations in their target language. Users can customize each chatbot with its <b>name, description, language, and proficiency level</b>.</p>
+        <ul align="left">
+          <li>Personalized LLM-powered chatbots</li>
+          <li>Target-language conversation practice</li>
+          <li>Microservices architecture</li>
+          <li>Event-driven communication with RabbitMQ</li>
+          <li>Multiple backend technologies working together</li>
+          <li>Fully containerized development environment</li>
+        </ul>
+      </details>
+      <div align="center">
+        <a href="https://langpals.onrender.com">
+          <img src="https://img.shields.io/badge/Try_LangPal-2563EB?style=for-the-badge&logo=link&logoColor=white" />
+        </a>
+        <a href="https://github.com/LangPal-App">
+          <img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&logo=github" />
+        </a>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <!-- Project 3 -->
+    <td width="50%" valign="top">
+      <a href="https://ahmadalkholy.github.io/Javascript-Chess-Game">
+        <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/9c9362b1-0132-4614-9514-87f64fb1e43d.png" alt="Chess game screenshot" width="100%" />
+      </a>
+      <div align="center">
+        <h3>03 · JavaScript Chess</h3>
+        <b>A complete chess experience running in the browser</b>
+      </div>
+      <details>
+        <summary>About this app</summary>
+        <p>An interactive chess game built from scratch with <b>JavaScript</b>, implementing the core rules and mechanics required for a complete playable experience. Includes an AI opponent powered by the Minimax algorithm, allowing users to play against the computer entirely in the browser.</p>
+        <ul align="left">
+          <li>Standard chess movement and rules</li>
+          <li>AI opponent using Minimax</li>
+          <li>Position evaluation and move selection</li>
+          <li>Interactive board and game state</li>
+          <li>Built without a chess framework</li>
+        </ul>
+      </details>
+      <div align="center">
+        <a href="https://ahmadalkholy.github.io/Javascript-Chess-Game">
+          <img src="https://img.shields.io/badge/Play_Chess-2563EB?style=for-the-badge&logo=link&logoColor=white" />
+        </a>
+        <a href="https://github.com/AhmadAlkholy/Javascript-Chess-Game">
+          <img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&logo=github" />
+        </a>
+      </div>
+    </td>
+    <!-- Project 4 -->
+    <td width="50%" valign="top">
+      <a href="https://poemchecker.onrender.com">
+        <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/6edd7f9c-c6c5-46e2-860e-07b8cb824ea0.png" alt="Poem Checker screenshot" width="100%" />
+      </a>
+      <div align="center">
+        <h3>04 · ميزان الشعر</h3>
+        <b dir="rtl" align="center">تحليل أوزان الشعر العربي بطريقة تفاعلية</b>
+      </div>
+      <details>
+        <summary dir="rtl" align="right">عن هذا المشروع</summary>
+        <div dir="rtl" align="right">
+          أداة تفاعلية تساعد على <b>تحليل الأبيات الشعرية والتعرف على أوزانها وبحورها</b>. تم تصميم المشروع ليكون مساعدًا للمهتمين بتعلم <b>علم العَروض والشعر العربي</b>، حيث يمكن للمستخدم إدخال الشطر الشعري والحصول على تحليل يساعده على فهم الوزن.
+        </div>
+        <ul dir="rtl" align="right">
+          <li>تحليل النص الشعري</li>
+          <li>التعرف على أوزان الشعر</li>
+          <li>مساعد لتعلم علم العَروض</li>
+          <li>تجربة استخدام بسيطة ومباشرة</li>
+          <li>معالجة النص وفق أنماط الأوزان الشعرية</li>
+        </ul>
+      </details>
+      <div align="center">
+        <a href="https://poemchecker.onrender.com">
+          <img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logoColor=white" />
+        </a>
+      </div>
+    </td>
+  </tr>
 </table>
-
-<br />
-
-<!-- ========================================================= -->
-<!-- 02 — LANGPAL -->
-<!-- ========================================================= -->
-
-<table>
-<tr>
-
-<td width="45%" valign="middle">
-
-<div align="center">
-
-### 02 · LangPal
-
-**Learn languages by talking to your own AI pal**
-
-</div>
-
----
-
-LangPal is a **microservices-based language learning platform** where users create personalized LLM-powered chatbots and practice conversations in their target language.
-
-Users can customize each chatbot with its **name, description, language, and proficiency level**.
-
-**Key Features**
-
-- Personalized LLM-powered chatbots
-- Target-language conversation practice
-- Microservices architecture
-- Event-driven communication with RabbitMQ
-- Multiple backend technologies working together
-- Fully containerized development environment
-
-<br />
-
-<div align="center">
-
-<a href="https://langpals.onrender.com">
-<img src="https://img.shields.io/badge/Try_LangPal-2563EB?style=for-the-badge&logo=link&logoColor=white" />
-</a>
-
-<a href="https://github.com/LangPal-App">
-<img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
-</td>
-
-<td width="55%" valign="middle">
-
-<a href="https://langpals.onrender.com">
-<img src="https://baaeed-production.s3-eu-west-1.amazonaws.com/files/profiles/photos/903651/f6fb4062-c18d-42d9-8386-f4db446e9da2.png" width="100%" />
-</a>
-
-</td>
-
-</tr>
-</table>
-
-<br />
-
-<!-- ========================================================= -->
-<!-- 03 — CHESS -->
-<!-- ========================================================= -->
-
-<table>
-<tr>
-
-<td width="55%" valign="middle">
-
-<a href="https://ahmadalkholy.github.io/Javascript-Chess-Game">
-<img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/9c9362b1-0132-4614-9514-87f64fb1e43d.png" width="100%" />
-</a>
-
-</td>
-
-<td width="45%" valign="middle">
-
-<div align="center">
-
-### 03 · JavaScript Chess
-
-**A complete chess experience running in the browser**
-
-</div>
-
----
-
-An interactive chess game built from scratch with **JavaScript**, implementing the core rules and mechanics required for a complete playable experience.
-
-The project includes an **AI opponent powered by the Minimax algorithm**, allowing users to play against the computer entirely in the browser.
-
-**Key Features**
-
-- Standard chess movement and rules
-- AI opponent using Minimax
-- Position evaluation and move selection
-- Interactive board and game state
-- Built without a chess framework
-
-<br />
-
-<div align="center">
-
-<a href="https://ahmadalkholy.github.io/Javascript-Chess-Game">
-  <img src="https://img.shields.io/badge/Play_Chess-2563EB?style=for-the-badge&logo=link&logoColor=white" />
-</a>
-
-<a href="https://github.com/AhmadAlkholy/Javascript-Chess-Game">
-<img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<br />
-
-<!-- ========================================================= -->
-<!-- 04 — POEM CHECKER -->
-<!-- ========================================================= -->
-
-<table>
-<tr>
-
-<td width="45%" valign="middle">
-
-<div align="center">
-
-### 04 · ميزان الشعر
-
-**تحليل أوزان الشعر العربي بطريقة تفاعلية**
-
-</div>
-
----
-
-<div dir="rtl" align="right">
-
-أداة تفاعلية تساعد على **تحليل الأبيات الشعرية والتعرف على أوزانها وبحورها**.
-
-تم تصميم المشروع ليكون مساعدًا للمهتمين بتعلم **علم العَروض والشعر العربي**، حيث يمكن للمستخدم إدخال الشطر الشعري والحصول على تحليل يساعده على فهم الوزن.
-
-</div>
-
-**الميزات الرئيسية**
-
-- تحليل النص الشعري
-- التعرف على أوزان الشعر
-- مساعد لتعلم علم العَروض
-- تجربة استخدام بسيطة ومباشرة
-- - معالجة النص وفق أنماط الأوزان الشعرية
-
-<br />
-
-<div align="center">
-
-<a href="https://poemchecker.onrender.com">
-<img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logoColor=white" />
-</a>
-
-</div>
-
-</td>
-
-<td width="55%" valign="middle">
-
-<a href="https://poemchecker.onrender.com">
-<img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/6edd7f9c-c6c5-46e2-860e-07b8cb824ea0.png" width="100%" />
-</a>
-
-</td>
-
-</tr>
-</table>
-</div>
 
 <br />
 
@@ -390,32 +250,23 @@ The project includes an **AI opponent powered by the Minimax algorithm**, allowi
   <details>
     <summary><b>Click to expand: Additional Projects & Contributions</b></summary>
     <br />
-    <table>
-      <tr>
-        <td>
-          <a href="https://packagist.org/packages/kholy/formbuilder">
-            <b>Form Builder Laravel Package</b>
-          </a><br/>
-          <sub>library for creating data oriented html forms.</sub>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="https://www.npmjs.com/package/multilanguage-handler">
-            <b>Multilangauge Handler Node.js Package</b>
-          </a><br/>
-          <sub>A multi-language handling library to support multi-languages in your app with the simplest most optimized way.</sub>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="https://github.com/AhmadAlkholy/Form-Builder">
-            <b>JavaScript Form Builder</b>
-          </a><br/>
-          <sub>Library for creating data oriented html bootstrap forms.</sub>
-        </td>
-      </tr>
-    </table>
+    <ul align="left">
+      <li>
+        <a href="https://packagist.org/packages/kholy/formbuilder"><b>Form Builder Laravel Package</b></a>
+        <br/>
+        <sub>Library for creating data oriented html forms.</sub>
+      </li>
+      <li>
+        <a href="https://www.npmjs.com/package/multilanguage-handler"><b>Multilangauge Handler Node.js Package</b></a>
+        <br/>
+        <sub>A multi-language handling library to support multi-languages in your app with the simplest most optimized way.</sub>
+      </li>
+      <li>
+        <a href="https://github.com/AhmadAlkholy/Form-Builder"><b>JavaScript Form Builder</b></a>
+        <br/>
+        <sub>Library for creating data oriented html bootstrap forms.</sub>
+      </li>
+    </ul>
   </details>
 </div>
 
