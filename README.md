@@ -60,7 +60,7 @@
 
 </div>
 
-<br />
+<!-- <br />
 
 <div align="center">
   <h4>Proficiency Breakdown</h4>
@@ -95,7 +95,7 @@
       </td>
     </tr>
   </table>
-</div>
+</div> -->
 
 ---
 
@@ -128,7 +128,7 @@
   <tr>
     <!-- Project 1 -->
     <td width="50%" valign="top">
-      <a href="https://ecommerce-3gni.onrender.com">
+      <a href="https://apps-kholy.onrender.com/ecommerce-demo">
         <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/a1f1abab-4130-406f-a1b1-d409c0755e3e.png" alt="E-commerce platform screenshot" width="100%" />
       </a>
       <div align="center">
@@ -147,14 +147,14 @@
         </ul>
       </details>
       <div align="center">
-        <a href="https://ecommerce-3gni.onrender.com">
+        <a href="https://apps-kholy.onrender.com/ecommerce-demo">
           <img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logoColor=white" />
         </a>
       </div>
     </td>
     <!-- Project 2 -->
     <td width="50%" valign="top">
-      <a href="https://langpals.onrender.com">
+      <a href="https://apps-kholy.onrender.com/langpal">
         <img src="https://baaeed-production.s3-eu-west-1.amazonaws.com/files/profiles/photos/903651/f6fb4062-c18d-42d9-8386-f4db446e9da2.png" alt="LangPal screenshot" width="100%" />
       </a>
       <div align="center">
@@ -174,7 +174,7 @@
         </ul>
       </details>
       <div align="center">
-        <a href="https://langpals.onrender.com">
+        <a href="https://apps-kholy.onrender.com/langpal">
           <img src="https://img.shields.io/badge/Try_LangPal-2563EB?style=for-the-badge&logo=link&logoColor=white" />
         </a>
         <a href="https://github.com/LangPal-App">
@@ -215,7 +215,7 @@
     </td>
     <!-- Project 4 -->
     <td width="50%" valign="top">
-      <a href="https://poemchecker.onrender.com">
+      <a href="https://apps-kholy.onrender.com/poemchecker">
         <img src="https://baaeed.hsoubcdn.com/files/profiles/photos/903651/6edd7f9c-c6c5-46e2-860e-07b8cb824ea0.png" alt="Poem Checker screenshot" width="100%" />
       </a>
       <div align="center">
@@ -236,7 +236,7 @@
         </ul>
       </details>
       <div align="center">
-        <a href="https://poemchecker.onrender.com">
+        <a href="https://apps-kholy.onrender.com/poemchecker">
           <img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logoColor=white" />
         </a>
       </div>
